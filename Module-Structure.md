@@ -8,11 +8,11 @@
   * Admin
 
 ### bene_event
-* *Feature module*
+* **Feature module**
 * Define fields for the Event content type
 
 ### bene_page
-* *Feature module*
+* **Feature module**
 * Define fields for the Page content type
 
 ### bene_media
@@ -21,12 +21,12 @@
 ## Existing
 
 ### bene_core
-* *Feature module*
+* **Feature module**
 * Define filter formats
 * Define view modes
 * Define image styles
 * Define core fields
-* **Should this be split into bene_core and bene_content?**
+* *Should this be split into bene_core and bene_content?*
 
 ### bene_social
 * Defines social media block
