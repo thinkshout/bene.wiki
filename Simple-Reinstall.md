@@ -6,5 +6,13 @@
  - `cd ~/Sites/SITENAME/web/profiles/bene`.
  - `drush mi --all`
 
+### Configure for local development:
+ - Enable Twig debugging in `sites/default/services.yml` by setting debug: true.
+ - From `/web/`, run `chmod 777 sites/default` then:
+ - `cp sites/example.settings.local.php sites/default/settings.local.php`
+ - Uncomment the `settings.local.php` lines in `settings.php`.
+ - `drush cr` and you should be ready to work. 
+
+
 ### To pull in updates to the profile: 
  - run `robo dev:update` from the project root (`~/Sites/SITENAME`).
