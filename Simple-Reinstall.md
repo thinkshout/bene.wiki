@@ -15,4 +15,13 @@
 
 
 ### To pull in updates to the profile: 
- - run `robo dev:update` from the project root (`~/Sites/SITENAME`).
+ - Run `robo dev:update` from the project root (`~/Sites/SITENAME`).
+
+### Theming
+ - `rake install`
+ - `cd` to the `bene_base` theme if you are doing core distro development:
+    `cd ~/Sites/SITENAME/web/profiles/bene/themes/bene_base;rake serve`
+
+ - `cd` to the bene_child theme if you are working on theming of a distro:
+    `cd ~/Sites/SITENAME/web/profiles/bene/themes/bene_child;rake serve`
+
