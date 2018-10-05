@@ -18,8 +18,9 @@
  - Run `robo dev:update` from the project root (`~/Sites/SITENAME`).
 
 ### Theming
- - `cd` to the `bene_base` theme if you are doing core distro development:
-    `cd ~/Sites/SITENAME/web/profiles/bene/themes/bene_base;`
+ - Note that the `bene_base` theme, used on the first 3 bene sites, is now deprecated. Work there should only be done if in support of those sites, and it is preferable to update their themes to be based on the new `bene_parent` theme.
+ - `cd` to the `bene_parent` theme if you are doing core distro development:
+    `cd ~/Sites/SITENAME/web/profiles/bene/themes/bene_parent;`
 
  - `cd` to the bene_child theme if you are working on theming of a distro:
     `cd ~/Sites/SITENAME/web/profiles/bene/themes/bene_child;`
