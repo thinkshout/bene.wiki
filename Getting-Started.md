@@ -23,3 +23,14 @@ When working on a Bene site, your repository is a clone of the site's Pantheon r
 * `/web/profiles/bene/composer.json` -- This is where most of the site's module & library requirements are dictated. If you are adding a new module to your project, it likely needs to be added here: NOT in composer.json at the top level.
 * `/web/modules/contrib/` -- You should see all the contributed modules required by Bene here.
 * `/web/profiles/bene/modules/contrib` -- This directory should always be empty or non-existant. It will appear, and get populated, if you run composer commands from `/web/profiles/bene`, which you may wish to do to require a new module. If this directory appears, you should move any modules contained up to `/web/modules/contrib` and delete it.
+
+## Committing to Bene
+If your work requires making changes to anything in the Bene profile (anything inside `/web/profiles/bene`), which is not uncommon, you need to submit those changes to Bene itself.
+
+### Establishing a Bene Repo & Branch
+Check to see if you have a `.git` inside `/web/profiles/bene`. If you do not, you'll need one. Replace your `/web/profiles/bene` directory by cloning the Bene repo. 
+```
+cd /web/profiles/
+mv bene ~/old-bene-directory
+git clone git@github.com:thinkshout/bene.git
+```
