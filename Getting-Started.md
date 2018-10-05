@@ -15,11 +15,11 @@ The following repositories exist and are used for Bene projects.
 ## Bene Site Structure
 When working on a Bene site, your repository is a clone of the site's Pantheon repository. As a result, the repo contains the entire Drupal root, which is different from most ThinkShout projects. Here are some important paths in that Repository to keep in mind:
 
-`/composer.json` -- A surprisingly short composer.json, compared to other projects. This is because the responsibility for requiring modules and libraries is primarily handed off to the Bene profile.
-`/.git` -- Your site's git repo.
-`/.git/config` -- Your git config. The Origin repo should be pointed to Github, never to Pantheon. Pantheon may be added as a secondary remote if you are doing deployments only. Note that if you clone the Pantheon repo, it is easy to forget you have done this and accidentally work with the wrong Origin!
-`/web/themes/custom` -- The vast majority of work on most Bene projects happens here. It should contain a theme with a name matching your project: `coolclient_bene` for example.
-`/web/profiles/bene` -- Where the bene profile lives. For development purposes, this may contain its own `.git`, which points to the [bene repository](https://github.com/thinkshout/bene). This can become very confusing! We discuss this more in "committing to Bene" below. Suffice it to say: any changes you make within this directory must be committed to the bene project itself you want them to persist.
-`/web/profiles/bene/composer.json` -- This is where most of the site's module & library requirements are dictated. If you are adding a new module to your project, it likely needs to be added here: NOT in composer.json at the top level.
-`/web/modules/contrib/` -- You should see all the contributed modules required by Bene here.
-`/web/profiles/bene/modules/contrib` -- This directory should always be empty or non-existant. It will appear, and get populated, if you run composer commands from `/web/profiles/bene`, which you may wish to do to require a new module. If this directory appears, you should move any modules contained up to `/web/modules/contrib` and delete it.
+* `/composer.json` -- A surprisingly short composer.json, compared to other projects. This is because the responsibility for requiring modules and libraries is primarily handed off to the Bene profile.
+* `/.git` -- Your site's git repo.
+* `/.git/config` -- Your git config. The Origin repo should be pointed to Github, never to Pantheon. Pantheon may be added as a secondary remote if you are doing deployments only. Note that if you clone the Pantheon repo, it is easy to forget you have done this and accidentally work with the wrong Origin!
+* `/web/themes/custom` -- The vast majority of work on most Bene projects happens here. It should contain a theme with a name matching your project: `coolclient_bene` for example.
+* `/web/profiles/bene` -- Where the bene profile lives. For development purposes, this may contain its own `.git`, which points to the [bene repository](https://github.com/thinkshout/bene). This can become very confusing! We discuss this more in "committing to Bene" below. Suffice it to say: any changes you make within this directory must be committed to the bene project itself you want them to persist.
+* `/web/profiles/bene/composer.json` -- This is where most of the site's module & library requirements are dictated. If you are adding a new module to your project, it likely needs to be added here: NOT in composer.json at the top level.
+* `/web/modules/contrib/` -- You should see all the contributed modules required by Bene here.
+* `/web/profiles/bene/modules/contrib` -- This directory should always be empty or non-existant. It will appear, and get populated, if you run composer commands from `/web/profiles/bene`, which you may wish to do to require a new module. If this directory appears, you should move any modules contained up to `/web/modules/contrib` and delete it.
