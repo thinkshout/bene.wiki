@@ -14,6 +14,7 @@ The following repositories exist and are used for Bene projects.
 
 ## Bene Site Structure
 When working on a Bene site, your repository is a clone of the site's Pantheon repository. As a result, the repo contains the entire Drupal root, which is different from most ThinkShout projects. Here are some important paths in that Repository to keep in mind:
+
 `/composer.json` -- A surprisingly short composer.json, compared to other projects. This is because the responsibility for requiring modules and libraries is primarily handed off to the Bene profile.
 `/.git` -- Your site's git repo.
 `/.git/config` -- Your git config. The Origin repo should be pointed to Github, never to Pantheon. Pantheon may be added as a secondary remote if you are doing deployments only. Note that if you clone the Pantheon repo, it is easy to forget you have done this and accidentally work with the wrong Origin!
