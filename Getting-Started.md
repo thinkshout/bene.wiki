@@ -33,4 +33,48 @@ Check to see if you have a `.git` inside `/web/profiles/bene`. If you do not, yo
 cd /web/profiles/
 mv bene ~/old-bene-directory
 git clone git@github.com:thinkshout/bene.git
+git status
 ```
+If you see a bunch of changes from the git status, this means that your site is not using the latest commit of Bene. Check your composer.json to figure out which branch, tag, or commit of Bene you are using, then check out that tag or commit:
+```
+cd bene
+git checkout XXXXX
+```
+You can confirm that you found the right commit by running git status from the parent project: you should no longer see a swath of changes inside `/web/profiles/bene`.
+Now, if you are not on a branch specific to your project, create one:
+```
+cd /web/profiles/bene
+git checkout -b coolproject
+```
+You now have a Bene branch to work from. Each Bene Project should have its own base branch to work from while it is in development. Additional branches for separate tasks and tickets should be branched off of it.
+
+### Committing to your Bene Branch
+You now have 2 .git repositories watching the files in `/web/profiles/bene`: the one at the top of your project (your Project repo) and the one inside the profile (the Bene repo). While it is tempting to commit these files from your Project repo, that is a bad idea. The commit history for these files needs to exist within Bene itself.
+
+You should create additional branches as needed within the Bene repo and push these changes, and manage related pull requests, through Bene. To pull these changes down to other copies of your Project, see the next section.
+
+Note that you cannot make this easier by editing the Project repo's .gitignore, because changes to these files in Bene WILL eventually need to be committed to the repository.
+
+### Using your Bene Branch
+Your Bene Branch work will not be available to other collaborators on your project until you configure your project to use it.
+
+You need to tell your project to use your new bene branch. From the root of your project:
+`composer require drupal/bene dev-coolproject`
+This will switch the project to using your new branch of Bene, pulling the latest version from Github. To get future changes on that branch, you can either add the latest # to your composer requirement:
+`composer require drupal/bene dev-coolproject#abc123latesthash456xyz`
+Or you can run `composer update drupal/bene`.
+
+### Merging your Bene changes
+Let's say you are working on a feature for your Project ("coolproject") in a branch called `42_meaning_of_life`. This is branched off of your primary `develop` branch. This work required some updates to Bene, so you forked your `coolproject` Bene branch, and have a sub-branch called `coolproject_42`. Now, you want to review and merge your changes.
+
+On your `42_meaning_of_life` branch, create a sub-branch called `42_meaning_of_life_CLEANUP`. Edit Composer.json and change the reference to `"drupal/bene": "dev-coolproject-42"` to be `"drupal/bene": "dev-coolproject"`. Commit and push. This branch will be used to correct the develop branch after your pull request is approved.
+
+Create a pull request to pull your CLEANUP branch into your `42_meaning_of_life` branch. The comment can be "do not review".
+
+Create a pull request for your bene work in the Bene github repo, to pull `coolproject_42` into `coolproject`. In the comments, be sure to include a link to your Project ticket.
+
+Create a pull request on your Project repo to merge `42_meaning_of_life` into `develop`. In the description, be sure to include a link to the first pull request.
+
+You now have 3 pull requests: a Bene pull request, a Cleanup pull request, and a Project pull request. They should be merged in that order once the Bene and Project pull requests are approved: Merge the Bene pull request. Then Merge the Cleanup pull request. Then, finally, merge the Project pull request.
+
+Now, checkout the develop branch of your project and pull changes. Then run `composer update drupal/bene` and commit the changes that come in: they should align with the work you just merged. Commit these changes with a reference to ticket 42.
