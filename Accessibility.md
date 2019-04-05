@@ -2,9 +2,9 @@
 
 1. Create a basic page (here /node/add/page) for Accessibility, I named mine /accessibility
 2. Modify the file web/profiles/contrib/bene/themes/bene_parent/templates/html.html.twig to include 
-    <a href="/accessibility" class="visually-hidden focusable skip-link">
-      {{ 'Accessibility'|t }}
-    </a>
+    `<a href="/accessibility" class="visually-hidden focusable skip-link">`
+      `{{ 'Accessibility'|t }}`
+    `</a>`
 3. Include the following text on the page. This text is based on templates found on the W3 page: https://www.w3.org/WAI/planning/org-policies/ Be sure to replace [Org] with the name of the organization for whom we are making this Bene site.
 
 
