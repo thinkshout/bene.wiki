@@ -14,7 +14,7 @@ Third-party content providers are aware of our web accessibility policy, and we 
 
 
 4. Below this text add a web form that includes 
-Name
-Email
-What the problem is
+* Name
+* Email
+* What the problem is
 
