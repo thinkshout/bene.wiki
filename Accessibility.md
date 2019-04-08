@@ -22,17 +22,17 @@ Redirect path: <leave this empty>
 Auto-reply: <leave this empty>
 
 Manage Fields:
-Description of problem, request, or question: Text(plain, long), required, field_comments_or_questions
-Email Address: Email field_email_address
-Name: Text (plain) field_full_name
-Page where you encountered this problem: Text (plain) field_page_exhibiting_problem
+* Description of problem, request, or question: Text(plain, long), required, field_comments_or_questions
+* Email Address: Email field_email_address
+* Name: Text (plain) field_full_name
+* Page where you encountered this problem: Text (plain) field_page_exhibiting_problem
 
 Manage form display:
-disable all fields except
-Name
-Email Address
-Page where you encountered this problem
-Description of problem, request, or question
+* disable all fields except
+* Name
+* Email Address
+* Page where you encountered this problem
+* Description of problem, request, or question
 
 6. Go to the /admin/structure/block layout page and place a Contact block where you want it with the contact form you just created.
 
