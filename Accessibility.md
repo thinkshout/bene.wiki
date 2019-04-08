@@ -28,7 +28,7 @@ Manage Fields:
 * Page where you encountered this problem: Text (plain) field_page_exhibiting_problem
 
 Manage form display:
-* disable all fields except
+disable all fields except
 * Name
 * Email Address
 * Page where you encountered this problem
