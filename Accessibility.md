@@ -12,9 +12,30 @@
 All feedback will be compiled and considered during our review process. We use the process described at Website Accessibility Conformance Evaluation Methodology. Accessibility testing is also part of our publishing workflow for all new content.
 Third-party content providers are aware of our web accessibility policy, and we will give priority to vendors who are actively working to meet WCAG 2.0 guidelines.
 
+4. We are using https://www.drupal.org/project/contact_block to place the contact form in a block. So install it using > composer require drupal/contact_block > drush en contact_block.
 
-4. Below this text add a web form that includes 
-* Name
-* Email
-* What the problem is
+5. Create a new contact form here /admin/structure/contact. 
+Label: Accessibility Feedback
+Recipients: choose an email address of someone at the organization who will handle the feedback.
+Message: Thank you for your feedback.
+Redirect path: <leave this empty>
+Auto-reply: <leave this empty>
+
+Manage Fields:
+Description of problem, request, or question: Text(plain, long), required, field_comments_or_questions
+Email Address: Email field_email_address
+Name: Text (plain) field_full_name
+Page where you encountered this problem: Text (plain) field_page_exhibiting_problem
+
+Manage form display:
+disable all fields except
+Name
+Email Address
+Page where you encountered this problem
+Description of problem, request, or question
+
+6. Go to the /admin/structure/block layout page and place a Contact block where you want it with the contact form you just created.
+
+7. Theme the form.
+
 
