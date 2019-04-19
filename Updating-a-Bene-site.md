@@ -3,6 +3,7 @@
 * Confirm latest core version and patches apply without errors.
 * composer.lock should be the only change that shows.
 * Commit and push your changes.
+* Create a Pull Request from develop to master. Review if needed, merge.
 
 Notes specific to the bene-upstream site:
 * `git clone git@github.com:thinkshout/bene-upstream.git`
