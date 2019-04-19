@@ -6,6 +6,7 @@
 * Create a Pull Request from develop to master. Review if needed, merge.
 * On Pantheon, push code up to test, copy the live database/files to test, clear cache.
 * Do a `drush updb` and `drush cr`.
+* Check out the site to make sure it works right. Update the GitHub ticket and assign to the client for QA.
 
 Notes specific to the bene-upstream site:
 * `git clone git@github.com:thinkshout/bene-upstream.git`
