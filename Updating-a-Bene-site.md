@@ -1,5 +1,4 @@
-We're using the [https://github.com/thinkshout/bene-upstream/wiki](bene-upstream) site as the example here.
-* Clone your repo.
+* Clone your site repo.
 * `composer update thinkshout/bene --with-dependencies` (if the release is brand new, you might need `composer clear-cache`).
 * composer.lock should be the only change that shows.
 * Commit and push your changes.
