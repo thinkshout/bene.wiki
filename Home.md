@@ -1,1 +1,3 @@
-Welcome to the bene wiki!
+This is the Bene profile. Also see 
+https://github.com/thinkshout/bene-project
+https://github.com/thinkshout/bene-upstream
