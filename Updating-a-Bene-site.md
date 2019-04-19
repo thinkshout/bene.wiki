@@ -3,7 +3,7 @@
 * Confirm latest core version and patches apply without errors.
 * composer.lock should be the only change that shows.
 * Commit and push your changes.
-* Create a Pull Request from develop to master. Review if needed, merge.
+* Create a Pull Request from develop to master. Review if needed, make sure tests pass, merge.
 * On Pantheon, push code up to test, copy the live database/files to test, clear cache.
 * Do a `drush updb` and `drush cr`.
 * Check out the site to make sure it works right. Update the GitHub ticket and assign to the client for QA.
