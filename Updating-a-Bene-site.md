@@ -1,5 +1,6 @@
 * Clone your site repo.
 * `composer update thinkshout/bene --with-dependencies` (if the release is brand new, you might need `composer clear-cache`).
+* Confirm latest core version and patches apply without errors.
 * composer.lock should be the only change that shows.
 * Commit and push your changes.
 
