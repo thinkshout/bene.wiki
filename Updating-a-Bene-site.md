@@ -4,6 +4,8 @@
 * composer.lock should be the only change that shows.
 * Commit and push your changes.
 * Create a Pull Request from develop to master. Review if needed, merge.
+* On Pantheon, push code up to test, copy the live database/files to test, clear cache.
+* Do a `drush updb` and `drush cr`.
 
 Notes specific to the bene-upstream site:
 * `git clone git@github.com:thinkshout/bene-upstream.git`
