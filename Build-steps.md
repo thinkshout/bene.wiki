@@ -1,3 +1,4 @@
+## Configuration
 - [ ] Create a custom 404 page (basic page), and set it at /admin/config/system/site-information
 - [ ] Set the Google Analytics ID at /admin/config/system/google-analytics
 - [ ] Set site name at /admin/config/system/site-information
@@ -6,3 +7,8 @@
 - [ ] Pantheon: Make sure backups are running (daily and weekly)
 - [ ] Check /admin/config/development/logging (should have None and 1000)
 - [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
+
+## Content
+
+## Redirects
+
