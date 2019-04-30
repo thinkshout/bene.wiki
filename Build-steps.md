@@ -8,6 +8,14 @@
 - [ ] Check /admin/config/development/logging (should have None and 1000)
 - [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
 
+
+## Launch prep
+- [ ] On Pantheon, live tab, under Domains/HTTPS connect domains (example.org and www.example.org).
+- [ ] If possible, download HTTPS validation files and have client put those in the right spot.
+
+## Launch
+
+
 ## Content
 
 ## Redirects
