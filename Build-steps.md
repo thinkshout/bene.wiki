@@ -14,8 +14,12 @@
 - [ ] On Pantheon, live tab, under Domains/HTTPS connect domains (example.org and www.example.org).
 - [ ] If possible, download HTTPS validation files and have person who manages DNS put those in the right spot.
 
+
 ## Launch
-- [ ] Set TTL in DNS to one day
+- [ ] Set domain in settings.php (https://pantheon.io/docs/redirects/#redirect-to-https-and-the-primary-domain), push up to test.
+- [ ] Change DNS.
+- [ ] As soon as Pantheon says domains are launched, Push domain change in settings.php to live.
+- [ ] Set TTL in DNS to one day (no rush).
 
 ## Content
 
