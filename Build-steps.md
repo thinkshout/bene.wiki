@@ -10,11 +10,12 @@
 
 
 ## Launch prep
+- [ ] Set TTL in DNS to 15 minutes
 - [ ] On Pantheon, live tab, under Domains/HTTPS connect domains (example.org and www.example.org).
-- [ ] If possible, download HTTPS validation files and have client put those in the right spot.
+- [ ] If possible, download HTTPS validation files and have person who manages DNS put those in the right spot.
 
 ## Launch
-
+- [ ] Set TTL in DNS to one day
 
 ## Content
 
