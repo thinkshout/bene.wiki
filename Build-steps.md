@@ -4,3 +4,5 @@
 - [ ] Set email address at /admin/config/system/site-information
 - [ ] Add SPF record https://pantheon.io/docs/email/#are-there-spf-records-for-pantheons-local-mta-postfix
 - [ ] Pantheon: Make sure backups are running (daily and weekly)
+- [ ] Check /admin/config/development/logging (should have None and 1000)
+- [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
