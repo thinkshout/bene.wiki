@@ -5,6 +5,7 @@
 * Update modules: Look on an existing site or build one locally, enable all bene modules that are listed in composer.json (under require) and get the security notices from /admin/reports/updates.
 * Try re-applying patches using
   * `rm -rf ./vendor/`
+  * `rm composer.lock`
   * `composer install`.
   * If one fails, perhaps patch is no longer needed or check for an updated patch. Update composer.json as appropriate. 
 * Commit your changes to composer.json. Note that composer.lock is ignored, and this is normal. That is why you must be forceful in your requirements: you can't just run `composer update` -- that doesn't do anything away from your local environment!
