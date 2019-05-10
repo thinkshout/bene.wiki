@@ -1,7 +1,7 @@
 * Clone your site repo.
 * `composer update thinkshout/bene --with-dependencies` (if the release is brand new, you might need `composer clear-cache`).
 * Confirm latest core version and patches apply without errors.
-* composer.lock should be the only change that shows.
+* composer.lock should be the only change that shows, unless scaffolded files (anything in `web/*`, `default.settings.php`, etc.) changed.
 * Commit and push your changes.
 * Create a Pull Request from develop to master. Review if needed, make sure tests pass, merge.
 * On Pantheon, make a backup of test (Manually or using `terminus backup:create wri-bene.test`) push code up to test, copy the live database/files to test, clear cache.
