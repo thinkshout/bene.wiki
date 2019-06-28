@@ -8,6 +8,7 @@
 - [ ] Pantheon: Make sure backups are running (daily and weekly)
 - [ ] Check /admin/config/development/logging (should have None and 1000)
 - [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
+- [ ] Enable Redis on Pantheon (settings)
 
 ## Launch prep
 - [ ] Make sure Pantheon account is paid
