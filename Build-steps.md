@@ -12,6 +12,9 @@
 - [ ] Enable Redis on Pantheon (settings)
 - [ ] Ensure all dev modules are disabled (todo: devel, stage_file_proxy, kint, reroute_email, etc.)
 - [ ] Do a Google Lighthouse test (browser dev tools)
+- [ ] Review Drupal error logs
+- [ ] Review PHP errors (todo: Pantheon dashboard fine?)
+- [ ] Review browser console errors
 
 ## Launch prep
 - [ ] Make sure Pantheon account is paid
