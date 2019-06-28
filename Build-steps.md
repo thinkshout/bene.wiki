@@ -1,6 +1,7 @@
 ## Configuration
+- [ ] Check what Bene branch the site is linked to, it should be the latest tagged release.
 - [ ] Create a custom 404 page (basic page), and set it at /admin/config/system/site-information
-- [ ] Set the Google Analytics ID at /admin/config/system/google-analytics
+- [ ] Set the Google Analytics ID at /admin/config/system/google-analytics (or using GTM).
 - [ ] Set site name at /admin/config/system/site-information
 - [ ] Set email address at /admin/config/system/site-information
 - [ ] Add SPF record https://pantheon.io/docs/email/#are-there-spf-records-for-pantheons-local-mta-postfix
@@ -8,12 +9,10 @@
 - [ ] Check /admin/config/development/logging (should have None and 1000)
 - [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
 
-
 ## Launch prep
 - [ ] Set TTL in DNS to 15 minutes
 - [ ] On Pantheon, live tab, under Domains/HTTPS connect domains (example.org and www.example.org).
 - [ ] If possible, download HTTPS validation files and have person who manages DNS put those in the right spot.
-
 
 ## Launch
 - [ ] Set domain in settings.php (https://pantheon.io/docs/redirects/#redirect-to-https-and-the-primary-domain), push up to test.
