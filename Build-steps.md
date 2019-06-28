@@ -15,6 +15,7 @@
 - [ ] Review Drupal error logs
 - [ ] Review PHP errors (todo: Pantheon dashboard fine?)
 - [ ] Review browser console errors
+- [ ] Check for security updates to core/modules.
 
 ## Launch prep
 - [ ] Make sure Pantheon account is paid
