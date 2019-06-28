@@ -3,6 +3,7 @@
 - [ ] Create a custom 404 page (basic page), and set it at /admin/config/system/site-information
 - [ ] Set the Google Analytics ID at /admin/config/system/google-analytics (or using GTM).
 - [ ] Set site name at /admin/config/system/site-information
+- [ ] Set contact us email (/admin/structure/contact/manage/contact_us)
 - [ ] Set email address at /admin/config/system/site-information
 - [ ] Add SPF record https://pantheon.io/docs/email/#are-there-spf-records-for-pantheons-local-mta-postfix
 - [ ] Pantheon: Make sure backups are running (daily and weekly)
