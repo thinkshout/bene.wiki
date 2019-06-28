@@ -11,6 +11,7 @@
 - [ ] Check /admin/config/development/performance (should have 15 minutes or 1 hour and both boxes checked)
 - [ ] Enable Redis on Pantheon (settings)
 - [ ] Ensure all dev modules are disabled (todo: devel, stage_file_proxy, kint, reroute_email, etc.)
+- [ ] Do a Google Lighthouse test (browser dev tools)
 
 ## Launch prep
 - [ ] Make sure Pantheon account is paid
