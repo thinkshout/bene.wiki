@@ -25,9 +25,11 @@
 
 ## Launch
 - [ ] Set domain in settings.php (https://pantheon.io/docs/redirects/#redirect-to-https-and-the-primary-domain), push up to test.
+- [ ] Ensure there's a redirect from live-myproject.pantheonsite.io to the live domain in settings.php.
 - [ ] Change DNS.
 - [ ] As soon as Pantheon says domains are launched, Push domain change in settings.php to live.
 - [ ] Set TTL in DNS to one day (no rush).
+
 
 ## Content
 
